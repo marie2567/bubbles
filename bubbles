@@ -1,0 +1,26 @@
+import turtle
+import random
+
+paper=turtle.Screen()
+pen= turtle.Turtle()
+paper.bgcolor("navy")
+pen.speed(100)
+pen.color("white")
+
+for i in range(20):
+  for i in range (36):
+    l=random.randint(5,10)
+    pen.forward(l)
+    
+    pen.right(10)
+  
+  x=random.randint(-200,200)
+  y=random.randint(-200,200)
+  pen.up()
+  pen.goto(x,y)
+  pen.down()
+
+  r=random.randint(0,255)
+  g=random.randint(0,255)
+  b=random.randint(0,255)
+  pen.color(r,g,b)
